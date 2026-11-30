@@ -1,0 +1,25 @@
+# Python laikini failai
+__pycache__/
+*.py[cod]
+
+# Virtualios aplinkos
+.venv/
+venv/
+
+# Vietiniai nustatymai / paslaptys
+.env
+.env.*
+
+# SQLite pagalbiniai vykdymo failai
+*.db-journal
+*.db-wal
+*.db-shm
+*.bak
+
+
+# Vidiniai kūrimo etapų užrašai
+ETAPAS_*.md
+
+# OS failai
+Thumbs.db
+.DS_Store

@@ -1,0 +1,133 @@
+{
+  "executed_at": "2026-11-30T15:39:21.022752+00:00",
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "sqlite": "3.50.4"
+  },
+  "type": "Papildomi HTTP/DB regresiniai testavimo atvejai; laikina DB",
+  "total": 15,
+  "passed": 15,
+  "tests": [
+    {
+      "id": "RG-01",
+      "requirement": "FR-09",
+      "description": "To paties kliento automobilis pakeičiamas, pranešimų istorija išlieka.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4085.01
+    },
+    {
+      "id": "RG-02",
+      "requirement": "FR-09; NF-16",
+      "description": "Darbuotojo HTTP bandymas perkelti vizitą kitam klientui atmetamas.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 3878.14
+    },
+    {
+      "id": "RG-03",
+      "requirement": "FR-09; NF-11",
+      "description": "Klientas keičia savo automobilį, svetimo negali pasirinkti.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4063.16
+    },
+    {
+      "id": "RG-04",
+      "requirement": "NF-05; NF-16",
+      "description": "Tiesioginis vizito client_id pakeitimas arba NULL DB atmetamas.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4012.35
+    },
+    {
+      "id": "RG-05",
+      "requirement": "NF-05; NF-16",
+      "description": "Apsauga įdiegiama esamai DB; pakartotinis paleidimas nekeičia įrašų.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 3922.78
+    },
+    {
+      "id": "RG-06",
+      "requirement": "FR-07; FR-09",
+      "description": "Keičiant vizitą laisvo laiko užklausa negali naudoti kito kliento automobilio.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 3881.74
+    },
+    {
+      "id": "RG-07",
+      "requirement": "FR-14; FR-15",
+      "description": "Pirmas juodraštis palieka Naujas, pateikimas nustato Derinamas.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4172.5
+    },
+    {
+      "id": "RG-08",
+      "requirement": "FR-14; FR-16",
+      "description": "Po atmetimo naujo juodraščio sukūrimas ir redagavimas palieka Derinamas.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4280.26
+    },
+    {
+      "id": "RG-09",
+      "requirement": "FR-14; FR-16",
+      "description": "Pakartotinai atmetus pasiūlymą išlieka Derinamas ir galima paruošti grąžinimui.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4365.06
+    },
+    {
+      "id": "RG-10",
+      "requirement": "FR-14",
+      "description": "Tuščia versija ir detalė be ankstesnės patvirtintos apimties atmetamos be dalinių pakeitimų.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4165.28
+    },
+    {
+      "id": "RG-11",
+      "requirement": "FR-17; FR-19; FR-21",
+      "description": "Papildymas nedubliuoja užduočių ir nekeičia vykdomo užsakymo būsenos.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4297.53
+    },
+    {
+      "id": "RG-12",
+      "requirement": "FR-13",
+      "description": "Faktinis perdavimas nepakeičia privalomos netuščios užbaigimo pastabos.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4451.11
+    },
+    {
+      "id": "RG-13",
+      "requirement": "FR-01; NF-10",
+      "description": "Atskirai patikrinti visų keturių vaidmenų prisijungimo ir sesijos rezultatai.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 6041.1
+    },
+    {
+      "id": "RG-14",
+      "requirement": "FR-25; FR-28",
+      "description": "Internetu registruojamas klientas, Vietoje – mokėjimą įrašęs darbuotojas.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 4400.86
+    },
+    {
+      "id": "RG-15",
+      "requirement": "FR-13; FR-22; NF-05",
+      "description": "Netekstinė privaloma pastaba atmetama stabdant, baigiant darbą ir uždarant užsakymą, nekeičiant verslo duomenų.",
+      "passed": true,
+      "error": "",
+      "duration_ms": 5159.44
+    }
+  ]
+}

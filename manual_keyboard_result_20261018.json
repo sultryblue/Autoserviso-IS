@@ -1,0 +1,13 @@
+{
+  "reported_on": "2026-10-18",
+  "evidence_type": "author_reported_manual_check",
+  "performed_by": "Viena iš projekto autorių",
+  "program_state": "Patikrinta programos kopija prieš galutines laiko kontrolės pataisas; kodo kontrolinė suma neužfiksuota.",
+  "reported_results": {
+    "Tab": "Pereina tarp laukų ir mygtukų.",
+    "Enter": "Aktyvuoja pasirinktus veiksmus.",
+    "Esc": "Uždaro dialogus."
+  },
+  "full_service_workflow_verified": false,
+  "environment": "Microsoft Edge; tiksli naršyklės versija ir lango matmenys neužfiksuoti."
+}

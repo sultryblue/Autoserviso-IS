@@ -1,0 +1,80 @@
+{
+  "started_at": "2026-11-30T15:37:37.741965+00:00",
+  "environment": {
+    "python": "3.13.14",
+    "node": "v22.16.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "source_sha256": {
+    "main.py": "65fed9eb07388c67449aa196bdc6bd1cad241816a42a2c6658763a46dfda6d09",
+    "schema.sql": "7d8596afa9f906769be436e96ff81c0a725f9320344eb6921a2d6791947f24c2",
+    "payment_provider.py": "353a1469a7839342a7ffdf607613812a605c394f21fe57bb935ea0626ed7fc08",
+    "notification_provider.py": "f6b1da33d86b2b4fc9c94f6a0fd19e1d0bce1ab2fc870435ce31fd958fb14c8a",
+    "static/app.js": "1a4fa7a7a19162d05f818b7f914ba6435a6607f81bf77a085bc09ac5cd87fd97",
+    "static/index.html": "b45557196339b6ce7cca299c99e033b18ed43a5df9d520dce96dc0734e075afc",
+    "static/style.css": "2e604ce8a9bd624faeed6581a2a0fe84ad42aea0743d54b000d5a2d883403602",
+    "test_system.py": "cbf961b09625ad5bd92cdc482a7018f784e3f0d9daad8dbb44237a592dd9358e",
+    "test_ui.js": "42022602d8a209d44246e37aa5901aeac69c3a2f50be9e226cd916f9cb789337",
+    "test_regressions.py": "540f322e58bbf49beb674c99f4b413bde1c66be04138c7ed411c1499c950ad76",
+    "test_visit_times.py": "d652e8883bdad7a22a518d9a060fea85249b3932749d63c7745896cd8984c902",
+    "test_browser.py": "4815979ca8ef6e689d8d93bddcd222696781ef8d4cacce9046f3474a991696aa",
+    "run_checks.py": "b360f08b4fd259fdee9968bc47d30a8661654178ce16370d91398fe9df1b64e8",
+    "timezone_data/Europe_Vilnius": "505cd15f7a2b09307c77d23397124fcb9794036a013ee0aed54265fb60fb0b75",
+    "timezone_data/README.txt": "385cfa3e08cde871a2e3466457f9f9a3b9daab3a272db56e84d0deb34bc2771a"
+  },
+  "demonstration_db_sha256_before": "06562aa794bf11c7e7cf67fb937ab78cf6f73613d4e7bbc3546a9d389243d160",
+  "runs": [
+    {
+      "run": 1,
+      "results": [
+        {
+          "group": "http_db",
+          "passed": 457,
+          "total": 457,
+          "exit_code": 0,
+          "started_at": "2026-11-30T15:37:37.893255+00:00",
+          "finished_at": "2026-11-30T15:38:15.139420+00:00",
+          "duration_seconds": 37.246,
+          "result_file": "test_results.json"
+        },
+        {
+          "group": "ui_logic",
+          "passed": 33,
+          "total": 33,
+          "exit_code": 0,
+          "started_at": "2026-11-30T15:38:15.163450+00:00",
+          "finished_at": "2026-11-30T15:38:15.344495+00:00",
+          "duration_seconds": 0.181,
+          "result_file": "test_ui_results.json"
+        },
+        {
+          "group": "regression",
+          "passed": 15,
+          "total": 15,
+          "exit_code": 0,
+          "started_at": "2026-11-30T15:38:15.344622+00:00",
+          "finished_at": "2026-11-30T15:39:21.218516+00:00",
+          "duration_seconds": 65.874,
+          "result_file": "test_regression_results.json"
+        },
+        {
+          "group": "visit_time_regression",
+          "passed": 10,
+          "total": 10,
+          "exit_code": 0,
+          "started_at": "2026-11-30T15:39:21.218657+00:00",
+          "finished_at": "2026-11-30T15:40:04.077909+00:00",
+          "duration_seconds": 42.859,
+          "result_file": "test_visit_time_results.json"
+        }
+      ],
+      "functional_passed": 515,
+      "functional_total": 515
+    }
+  ],
+  "demonstration_db_sha256_after": "06562aa794bf11c7e7cf67fb937ab78cf6f73613d4e7bbc3546a9d389243d160",
+  "demonstration_db_unchanged": true,
+  "source_unchanged": true,
+  "success": true,
+  "finished_at": "2026-11-30T15:40:04.085716+00:00"
+}
