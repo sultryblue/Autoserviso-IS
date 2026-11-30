@@ -38,7 +38,7 @@ Testams reikalingas Python ir Node.js. Visą automatinį rinkinį du kartus pale
 python run_checks.py --runs 2
 ```
 
-2026-11-30 testuota Windows 10 aplinkoje, naudojant Python 3.13.14 ir Node.js v22.16.0. Abu paleidimai sėkmingi:
+Testuota Windows 10 aplinkoje, naudojant Python 3.13.14 ir Node.js v22.16.0. Abu paleidimai sėkmingi:
 
 | Patikrų grupė | Rezultatas per paleidimą |
 |---|---:|
@@ -50,7 +50,6 @@ python run_checks.py --runs 2
 
 Rezultatai: `test_runs/20261130T151522Z/summary.json`, `run1` ir `run2` pakatalogiai. Kontrolinės sumos pateiktos `release_manifest.json`. Testai naudoja laikinas DB; demonstracinė bazė nekeičiama. `testdata` kataloge yra ankstesnių DB schemų pavyzdžiai migracijų testams.
 
-Pasirenkamam Chromium bandymui reikalingi Playwright ir Chromium (`python -m pip install playwright`, `python -m playwright install chromium`). Paleidimas: `python run_checks.py --runs 1 --browser`. Galutinei versijai šis bandymas neatliktas. Atskiros ankstesnės rankinės Edge patikros įrašas: `manual_keyboard_result_20261018.json`.
 
 ## Apribojimai
 
