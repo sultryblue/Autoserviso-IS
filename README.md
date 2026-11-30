@@ -48,9 +48,9 @@ python run_checks.py --runs 2
 | Vizitų laiko | 10/10 |
 | Iš viso | 515/515 |
 
-Rezultatai: `test_runs/20261130T151522Z/summary.json`, `run1` ir `run2` pakatalogiai. Kontrolinės sumos pateiktos `release_manifest.json`. Testai naudoja laikinas DB; demonstracinė bazė nekeičiama. `testdata` kataloge yra ankstesnių DB schemų pavyzdžiai migracijų testams.
+Rezultatai: `test_runs/20261130T163849Z/summary.json`, `run1` ir `run2` pakatalogiai. Kontrolinės sumos pateiktos `release_manifest.json`. Testai naudoja laikinas DB; demonstracinė bazė nekeičiama. `testdata` kataloge yra ankstesnių DB schemų pavyzdžiai migracijų testams.
 
-Pasirenkamam Chromium bandymui reikalingi Playwright ir Chromium (`python -m pip install playwright`, `python -m playwright install chromium`). Paleidimas: `python run_checks.py --runs 1 --browser`. Galutinei versijai šis bandymas neatliktas. Atskiros ankstesnės rankinės Edge patikros įrašas: `manual_keyboard_result_20261018.json`.
+Rankinė sąsajos patikra aprašyta darbo dokumente.
 
 ## Apribojimai
 

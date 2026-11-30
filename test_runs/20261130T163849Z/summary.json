@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-30T15:37:37.741965+00:00",
+  "started_at": "2026-11-30T16:38:49.543623+00:00",
   "environment": {
     "python": "3.13.14",
     "node": "v22.16.0",
@@ -17,8 +17,7 @@
     "test_ui.js": "42022602d8a209d44246e37aa5901aeac69c3a2f50be9e226cd916f9cb789337",
     "test_regressions.py": "540f322e58bbf49beb674c99f4b413bde1c66be04138c7ed411c1499c950ad76",
     "test_visit_times.py": "d652e8883bdad7a22a518d9a060fea85249b3932749d63c7745896cd8984c902",
-    "test_browser.py": "4815979ca8ef6e689d8d93bddcd222696781ef8d4cacce9046f3474a991696aa",
-    "run_checks.py": "b360f08b4fd259fdee9968bc47d30a8661654178ce16370d91398fe9df1b64e8",
+    "run_checks.py": "57a0113b71ea33d42e32c94ce834eb8e0b56e338b2e3da89971a744b0509b055",
     "timezone_data/Europe_Vilnius": "505cd15f7a2b09307c77d23397124fcb9794036a013ee0aed54265fb60fb0b75",
     "timezone_data/README.txt": "385cfa3e08cde871a2e3466457f9f9a3b9daab3a272db56e84d0deb34bc2771a"
   },
@@ -32,9 +31,9 @@
           "passed": 457,
           "total": 457,
           "exit_code": 0,
-          "started_at": "2026-11-30T15:37:37.893255+00:00",
-          "finished_at": "2026-11-30T15:38:15.139420+00:00",
-          "duration_seconds": 37.246,
+          "started_at": "2026-11-30T16:38:49.709005+00:00",
+          "finished_at": "2026-11-30T16:39:27.004778+00:00",
+          "duration_seconds": 37.296,
           "result_file": "test_results.json"
         },
         {
@@ -42,9 +41,9 @@
           "passed": 33,
           "total": 33,
           "exit_code": 0,
-          "started_at": "2026-11-30T15:38:15.163450+00:00",
-          "finished_at": "2026-11-30T15:38:15.344495+00:00",
-          "duration_seconds": 0.181,
+          "started_at": "2026-11-30T16:39:27.004939+00:00",
+          "finished_at": "2026-11-30T16:39:27.171881+00:00",
+          "duration_seconds": 0.167,
           "result_file": "test_ui_results.json"
         },
         {
@@ -52,9 +51,9 @@
           "passed": 15,
           "total": 15,
           "exit_code": 0,
-          "started_at": "2026-11-30T15:38:15.344622+00:00",
-          "finished_at": "2026-11-30T15:39:21.218516+00:00",
-          "duration_seconds": 65.874,
+          "started_at": "2026-11-30T16:39:27.172003+00:00",
+          "finished_at": "2026-11-30T16:40:30.809220+00:00",
+          "duration_seconds": 63.637,
           "result_file": "test_regression_results.json"
         },
         {
@@ -62,9 +61,56 @@
           "passed": 10,
           "total": 10,
           "exit_code": 0,
-          "started_at": "2026-11-30T15:39:21.218657+00:00",
-          "finished_at": "2026-11-30T15:40:04.077909+00:00",
-          "duration_seconds": 42.859,
+          "started_at": "2026-11-30T16:40:30.809353+00:00",
+          "finished_at": "2026-11-30T16:41:11.834810+00:00",
+          "duration_seconds": 41.025,
+          "result_file": "test_visit_time_results.json"
+        }
+      ],
+      "functional_passed": 515,
+      "functional_total": 515
+    },
+    {
+      "run": 2,
+      "results": [
+        {
+          "group": "http_db",
+          "passed": 457,
+          "total": 457,
+          "exit_code": 0,
+          "started_at": "2026-11-30T16:41:11.836162+00:00",
+          "finished_at": "2026-11-30T16:41:52.171035+00:00",
+          "duration_seconds": 40.335,
+          "result_file": "test_results.json"
+        },
+        {
+          "group": "ui_logic",
+          "passed": 33,
+          "total": 33,
+          "exit_code": 0,
+          "started_at": "2026-11-30T16:41:52.171322+00:00",
+          "finished_at": "2026-11-30T16:41:52.358093+00:00",
+          "duration_seconds": 0.187,
+          "result_file": "test_ui_results.json"
+        },
+        {
+          "group": "regression",
+          "passed": 15,
+          "total": 15,
+          "exit_code": 0,
+          "started_at": "2026-11-30T16:41:52.358207+00:00",
+          "finished_at": "2026-11-30T16:42:56.859019+00:00",
+          "duration_seconds": 64.501,
+          "result_file": "test_regression_results.json"
+        },
+        {
+          "group": "visit_time_regression",
+          "passed": 10,
+          "total": 10,
+          "exit_code": 0,
+          "started_at": "2026-11-30T16:42:56.859345+00:00",
+          "finished_at": "2026-11-30T16:43:39.245025+00:00",
+          "duration_seconds": 42.386,
           "result_file": "test_visit_time_results.json"
         }
       ],
@@ -76,5 +122,5 @@
   "demonstration_db_unchanged": true,
   "source_unchanged": true,
   "success": true,
-  "finished_at": "2026-11-30T15:40:04.085716+00:00"
+  "finished_at": "2026-11-30T16:43:39.253112+00:00"
 }

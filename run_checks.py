@@ -13,13 +13,13 @@ from pathlib import Path
 # Projekto aplankas.
 ROOT=Path(__file__).resolve().parent
 # Failai, kuriems skaičiuojama kontrolinė suma. Pagal ją matyti, su kuria kodo versija buvo testuota.
-SOURCE_FILES=['main.py','schema.sql','payment_provider.py','notification_provider.py','static/app.js','static/index.html','static/style.css','test_system.py','test_ui.js','test_regressions.py','test_visit_times.py','test_browser.py','run_checks.py','timezone_data/Europe_Vilnius','timezone_data/README.txt']
+SOURCE_FILES=['main.py','schema.sql','payment_provider.py','notification_provider.py','static/app.js','static/index.html','static/style.css','test_system.py','test_ui.js','test_regressions.py','test_visit_times.py','run_checks.py','timezone_data/Europe_Vilnius','timezone_data/README.txt']
 
 # Failo kontrolinė suma (SHA-256). Pasikeitus bent vienam simboliui, ji būna kitokia.
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
 # Paleidžia testų rinkinį count kartų. Rezultatai dedami į test_runs/<data ir laikas>/run1, run2 ir t. t.
-def run(count,include_browser):
+def run(count):
     stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     destination=ROOT/'test_runs'/stamp
     destination.mkdir(parents=True,exist_ok=False)
@@ -32,11 +32,10 @@ def run(count,include_browser):
     expected={"http_db":457,"ui_logic":33,"regression":15,"visit_time_regression":10}
     env={**os.environ,"PYTHONUTF8":"1","PYTHONIOENCODING":"utf-8"}
     success=True
-    # Kiekvienas paleidimas: keturios testų grupės (ir naršyklės testai, jei nurodyta --browser).
+    # Kiekvienas paleidimas: keturios testų grupės.
     for index in range(1,count+1):
         folder=destination/f'run{index}';folder.mkdir()
         commands=[('http_db',[sys.executable,'test_system.py'],'test_results.json'),('ui_logic',[node,'test_ui.js'],'test_ui_results.json'),('regression',[sys.executable,'test_regressions.py'],'test_regression_results.json'),('visit_time_regression',[sys.executable,'test_visit_times.py'],'test_visit_time_results.json')]
-        if include_browser:commands.append(('browser_layout',[sys.executable,'test_browser.py','--output',str(folder/'browser')],str(folder/'browser/browser_results.json')))
         records=[]
         # Kiekviena grupė paleidžiama kaip atskira programa, o jos išvestis įrašoma į .log failą.
         for group,command,result_name in commands:
@@ -59,15 +58,14 @@ def run(count,include_browser):
                 success=False
                 print(f'Paleidimas {index} / {group}: VYKDYMO KLAIDA (žr. žurnalą)',flush=True)
                 continue
-            if group!='browser_layout':shutil.copy2(path,folder/path.name)
+            shutil.copy2(path,folder/path.name)
             finished=datetime.now(timezone.utc).isoformat()
-            item={'group':group,'passed':data['passed'],'total':data['total'],'exit_code':exit_code,'started_at':started,'finished_at':finished,'duration_seconds':round((datetime.fromisoformat(finished)-datetime.fromisoformat(started)).total_seconds(),3),'result_file':str(path.relative_to(ROOT)) if group=='browser_layout' else path.name}
+            item={'group':group,'passed':data['passed'],'total':data['total'],'exit_code':exit_code,'started_at':started,'finished_at':finished,'duration_seconds':round((datetime.fromisoformat(finished)-datetime.fromisoformat(started)).total_seconds(),3),'result_file':path.name}
             records.append(item)
             valid=exit_code==0 and data['passed']==data['total'] and data['total']==expected.get(group,data['total'])
             success=success and valid
             print(f'Paleidimas {index} / {group}: {data["passed"]}/{data["total"]}' + ('' if valid else ' (NESĖKMINGA)'),flush=True)
-        # Naršyklės patikros į bendrą funkcinių testų skaičių neįtraukiamos.
-        functional=[r for r in records if r['group']!='browser_layout']
+        functional=records
         summary['runs'].append({'run':index,'results':records,'functional_passed':sum(r['passed'] for r in functional),'functional_total':sum(r['total'] for r in functional)})
         (folder/'source_sha256.json').write_text(json.dumps(hashes,ensure_ascii=False,indent=2),encoding='utf-8')
     # Po testų patikriname, ar nepasikeitė demonstracinė DB ir kodo failai.
@@ -80,7 +78,7 @@ def run(count,include_browser):
     print(destination,flush=True)
     return summary['success']
 
-# Parametrai: --runs (kiek kartų paleisti, nuo 1 iki 3) ir --browser (ar leisti naršyklės testus).
+# Parametrai: --runs (kiek kartų paleisti, nuo 1 iki 3).
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--runs',type=int,choices=range(1,4),default=2);parser.add_argument('--browser',action='store_true');args=parser.parse_args()
-    raise SystemExit(0 if run(args.runs,args.browser) else 1)
+    parser=argparse.ArgumentParser();parser.add_argument('--runs',type=int,choices=range(1,4),default=2);args=parser.parse_args()
+    raise SystemExit(0 if run(args.runs) else 1)

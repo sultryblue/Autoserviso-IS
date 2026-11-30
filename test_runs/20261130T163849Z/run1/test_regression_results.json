@@ -1,5 +1,5 @@
 {
-  "executed_at": "2026-11-30T15:39:21.022752+00:00",
+  "executed_at": "2026-11-30T16:40:30.598890+00:00",
   "environment": {
     "python": "3.13.14",
     "platform": "Windows-10-10.0.19045-SP0",
@@ -15,7 +15,7 @@
       "description": "To paties kliento automobilis pakeičiamas, pranešimų istorija išlieka.",
       "passed": true,
       "error": "",
-      "duration_ms": 4085.01
+      "duration_ms": 3676.93
     },
     {
       "id": "RG-02",
@@ -23,7 +23,7 @@
       "description": "Darbuotojo HTTP bandymas perkelti vizitą kitam klientui atmetamas.",
       "passed": true,
       "error": "",
-      "duration_ms": 3878.14
+      "duration_ms": 3756.98
     },
     {
       "id": "RG-03",
@@ -31,7 +31,7 @@
       "description": "Klientas keičia savo automobilį, svetimo negali pasirinkti.",
       "passed": true,
       "error": "",
-      "duration_ms": 4063.16
+      "duration_ms": 3836.46
     },
     {
       "id": "RG-04",
@@ -39,7 +39,7 @@
       "description": "Tiesioginis vizito client_id pakeitimas arba NULL DB atmetamas.",
       "passed": true,
       "error": "",
-      "duration_ms": 4012.35
+      "duration_ms": 3874.61
     },
     {
       "id": "RG-05",
@@ -47,7 +47,7 @@
       "description": "Apsauga įdiegiama esamai DB; pakartotinis paleidimas nekeičia įrašų.",
       "passed": true,
       "error": "",
-      "duration_ms": 3922.78
+      "duration_ms": 3855.1
     },
     {
       "id": "RG-06",
@@ -55,7 +55,7 @@
       "description": "Keičiant vizitą laisvo laiko užklausa negali naudoti kito kliento automobilio.",
       "passed": true,
       "error": "",
-      "duration_ms": 3881.74
+      "duration_ms": 3779.87
     },
     {
       "id": "RG-07",
@@ -63,7 +63,7 @@
       "description": "Pirmas juodraštis palieka Naujas, pateikimas nustato Derinamas.",
       "passed": true,
       "error": "",
-      "duration_ms": 4172.5
+      "duration_ms": 4007.72
     },
     {
       "id": "RG-08",
@@ -71,7 +71,7 @@
       "description": "Po atmetimo naujo juodraščio sukūrimas ir redagavimas palieka Derinamas.",
       "passed": true,
       "error": "",
-      "duration_ms": 4280.26
+      "duration_ms": 4083.01
     },
     {
       "id": "RG-09",
@@ -79,7 +79,7 @@
       "description": "Pakartotinai atmetus pasiūlymą išlieka Derinamas ir galima paruošti grąžinimui.",
       "passed": true,
       "error": "",
-      "duration_ms": 4365.06
+      "duration_ms": 4193.92
     },
     {
       "id": "RG-10",
@@ -87,7 +87,7 @@
       "description": "Tuščia versija ir detalė be ankstesnės patvirtintos apimties atmetamos be dalinių pakeitimų.",
       "passed": true,
       "error": "",
-      "duration_ms": 4165.28
+      "duration_ms": 4103.47
     },
     {
       "id": "RG-11",
@@ -95,7 +95,7 @@
       "description": "Papildymas nedubliuoja užduočių ir nekeičia vykdomo užsakymo būsenos.",
       "passed": true,
       "error": "",
-      "duration_ms": 4297.53
+      "duration_ms": 4527.85
     },
     {
       "id": "RG-12",
@@ -103,7 +103,7 @@
       "description": "Faktinis perdavimas nepakeičia privalomos netuščios užbaigimo pastabos.",
       "passed": true,
       "error": "",
-      "duration_ms": 4451.11
+      "duration_ms": 4300.83
     },
     {
       "id": "RG-13",
@@ -111,7 +111,7 @@
       "description": "Atskirai patikrinti visų keturių vaidmenų prisijungimo ir sesijos rezultatai.",
       "passed": true,
       "error": "",
-      "duration_ms": 6041.1
+      "duration_ms": 5434.73
     },
     {
       "id": "RG-14",
@@ -119,7 +119,7 @@
       "description": "Internetu registruojamas klientas, Vietoje – mokėjimą įrašęs darbuotojas.",
       "passed": true,
       "error": "",
-      "duration_ms": 4400.86
+      "duration_ms": 4215.68
     },
     {
       "id": "RG-15",
@@ -127,7 +127,7 @@
       "description": "Netekstinė privaloma pastaba atmetama stabdant, baigiant darbą ir uždarant užsakymą, nekeičiant verslo duomenų.",
       "passed": true,
       "error": "",
-      "duration_ms": 5159.44
+      "duration_ms": 5268.48
     }
   ]
 }

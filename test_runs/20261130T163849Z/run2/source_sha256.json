@@ -10,8 +10,7 @@
   "test_ui.js": "42022602d8a209d44246e37aa5901aeac69c3a2f50be9e226cd916f9cb789337",
   "test_regressions.py": "540f322e58bbf49beb674c99f4b413bde1c66be04138c7ed411c1499c950ad76",
   "test_visit_times.py": "d652e8883bdad7a22a518d9a060fea85249b3932749d63c7745896cd8984c902",
-  "test_browser.py": "4815979ca8ef6e689d8d93bddcd222696781ef8d4cacce9046f3474a991696aa",
-  "run_checks.py": "b360f08b4fd259fdee9968bc47d30a8661654178ce16370d91398fe9df1b64e8",
+  "run_checks.py": "57a0113b71ea33d42e32c94ce834eb8e0b56e338b2e3da89971a744b0509b055",
   "timezone_data/Europe_Vilnius": "505cd15f7a2b09307c77d23397124fcb9794036a013ee0aed54265fb60fb0b75",
   "timezone_data/README.txt": "385cfa3e08cde871a2e3466457f9f9a3b9daab3a272db56e84d0deb34bc2771a"
 }

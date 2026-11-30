@@ -20,6 +20,6 @@ test_10_timezone_fallback_and_clock (__main__.VisitTimeTests.test_10_timezone_fa
 LT-10 | FR-08; NF-08 | Be sistemos IANA bazės naudojami paketo duomenys, serverio laikrodis išlieka su Lietuvos zona. ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 41.329s
+Ran 10 tests in 40.353s
 
 OK

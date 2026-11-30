@@ -30,6 +30,6 @@ test_15_required_note_types (__main__.RegressionTests.test_15_required_note_type
 RG-15 | FR-13; FR-22; NF-05 | Netekstinė privaloma pastaba atmetama stabdant, baigiant darbą ir uždarant užsakymą, nekeičiant verslo duomenų. ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 65.182s
+Ran 15 tests in 62.921s
 
 OK
