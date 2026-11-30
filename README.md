@@ -38,7 +38,7 @@ Testams reikalingas Python ir Node.js. Visą automatinį rinkinį du kartus pale
 python run_checks.py --runs 2
 ```
 
-Testuota Windows 10 aplinkoje, naudojant Python 3.13.14 ir Node.js v22.16.0. Abu paleidimai sėkmingi:
+2026-11-30 testuota Windows 10 aplinkoje, naudojant Python 3.13.14 ir Node.js v22.16.0. Abu paleidimai sėkmingi:
 
 | Patikrų grupė | Rezultatas per paleidimą |
 |---|---:|
@@ -50,10 +50,7 @@ Testuota Windows 10 aplinkoje, naudojant Python 3.13.14 ir Node.js v22.16.0. Abu
 
 Rezultatai: `test_runs/20261130T163849Z/summary.json`, `run1` ir `run2` pakatalogiai. Kontrolinės sumos pateiktos `release_manifest.json`. Testai naudoja laikinas DB; demonstracinė bazė nekeičiama. `testdata` kataloge yra ankstesnių DB schemų pavyzdžiai migracijų testams.
 
-<<<<<<< HEAD
 Rankinė sąsajos patikra aprašyta darbo dokumente.
-=======
->>>>>>> 7eb45cc00d65e4fe4f4d19bc3b2587568e8a605e
 
 ## Apribojimai
 
